@@ -1,0 +1,10 @@
+[
+  {
+    "id_ulasan": "U001",
+    "pengulas": "budi",
+    "rating": 5,
+    "tanggal": "2026-01-10",
+    "teks": "Bagus sekali!",
+    "id_destinasi": 1
+  }
+]

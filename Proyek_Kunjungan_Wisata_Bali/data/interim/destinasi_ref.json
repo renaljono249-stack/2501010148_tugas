@@ -1,0 +1,10 @@
+[
+  {
+    "_id": 1,
+    "nama": "Pantai Kuta",
+    "kategori": "Pantai",
+    "lokasi": {
+      "kabupaten": "Badung"
+    }
+  }
+]

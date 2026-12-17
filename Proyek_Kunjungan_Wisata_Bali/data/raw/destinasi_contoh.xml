@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<destinasi_wisata>
+    <destinasi id="1">
+        <nama>Pantai Kuta</nama>
+        <kategori>Pantai</kategori>
+        <kabupaten>Badung</kabupaten>
+        <rating>4.5</rating>
+    </destinasi>
+    <destinasi id="2">
+        <nama>Tanah Lot</nama>
+        <kategori>Budaya</kategori>
+        <kabupaten>Tabanan</kabupaten>
+        <rating>4.8</rating>
+    </destinasi>
+    <destinasi id="3">
+        <nama>Kebun Raya Bedugul</nama>
+        <kategori>Alam</kategori>
+        <kabupaten>Tabanan</kabupaten>
+        <rating>4.6</rating>
+    </destinasi>
+</destinasi_wisata>
